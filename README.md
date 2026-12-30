@@ -1,5 +1,7 @@
 # Bash Automation Scripts
 
+[![CI](https://github.com/keshav-bawaniwal/bash-automation-scripts/actions/workflows/ci.yml/badge.svg)](https://github.com/keshav-bawaniwal/bash-automation-scripts/actions/workflows/ci.yml)
+
 Three small scripts for everyday Linux jobs, made to practise Bash.
 
 ## Scripts
